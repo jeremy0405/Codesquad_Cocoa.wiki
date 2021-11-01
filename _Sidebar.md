@@ -1,1 +1,1 @@
-[Day1](#Day1)
+[Day1](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day1)
