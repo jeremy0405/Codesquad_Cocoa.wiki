@@ -1,1 +1,2 @@
-Welcome to the Codesquad_Cocoa wiki!
+##Codesquad Cocoa
+기록용 Wiki
