@@ -1,8 +1,13 @@
 # Day2
 
 ### 코딩 스타일
+
 가독성을 좋게 하기 위해 자바 사용자들은 코딩 스타일 규칙을 정해 쓰고 있다.
+
+
 인텔리제이에 자바 스타일 가이드를 통해 코드 정렬(Ctrl+Alt+L) 하도록 설정하였다.
+
+
 직접 코딩 한 후 코드 정렬 전 후의 차이가 적도록 코딩을 계속 진행해야 겠다.
 
 ### 객체지향 생활 체조 규칙
@@ -16,28 +21,44 @@
 - [ ] 8. 제일 클래스(first class) 컬렉션을 쓴다.
 - [ ] 9. 게터getter/세터setter/프로퍼티property를 쓰지 않는다.
 
+
  아직은 무슨말인지 이해를 못하겠다.
 
+
 else 안쓰는 법은 메소드로 만들어서 return 하는 방법.
- 
+
  위의 규칙을 지키면 가독성이 좋아지고 궁극적으로 주석 없이 이해가능하게 코딩할 수 있다고 한다.
 
 
 ### 함수와 메소드
 - 함수를 사용하는 이유?
+
+
 코드를 분리하여 유지보수 시 편리하게 하기 위함.
+
+
 코드의 재활용이 용이.
 
 - 메소드와 함수의 차이는?
 자바에서 메소드 = 함수로 혼용하여 사용
+
+
 하지만 메소드와 함수는 엄연히 다름
+
+
 함수는 독립적으로 존재 가능하지만 메소드는 클래스 내에서 존재함. 또한 함수는 멀티쓰레드 환경에서도 안전하지만 클래스는 안전함을 보장하지 않음. 클래스에서 멀티쓰레드 환경에서도 안전함을 보장하기 위해 다양한 디자인 패턴을 사용한다고 알고 있음.
 
 
 ### 콘솔에서 자바 실행하기
+
 파일명.java 파일을 생성 후 코딩한 후에
+
+
 javac (자바 컴파일러)를 통해 .class 파일을 만듬.
+
+
 javac 파일명.java 를 통해 class 파일을 생성할 수 있고 이 파일은 바이트 코드로 작성됨.
+
 
 java 파일명	을 통해 자바를 실행.
 
@@ -64,8 +85,8 @@ public class Main {
 - BufferedReader() 를 활용하는 조금 어려운 읽기
 	- 왜 BufferedReader를 사용하는가?
 	BufferedReader 는 Scanner보다 속도가 훨씬 빠르다는 장점이 있다. 이는 입력된 데이터가 버퍼를 거쳐 전달되기 때문이다. 하지만 BufferedReader 는 Enter만 경계로 인식하고 받은 데이터가 String으로 고정되기 때문에 입력 데이터를 가공해야만 한다는 단점이 있다.
-	```java
-	import java.io.*;
+```java
+import java.io.*;
 	
 	public class Main {
 	
@@ -75,9 +96,9 @@ public class Main {
 			int i = Integer.parseInt(br.readLine());
 		}
 	}
-	```
+```
 	더 공부해야 할 키워드
-	```java
+```java
 	Stringtokenizer st = new Stringtokenizer(문자열);
 	int a = Integer.parseInt(st.nextToken());
 	
@@ -85,7 +106,7 @@ public class Main {
 	StringBuilder sb = new StringBuilder();
 	sb.append("*");
 	System.out.print(sb);
-	```
+```
 	
 
 ### Call by Value, Call by Reference
