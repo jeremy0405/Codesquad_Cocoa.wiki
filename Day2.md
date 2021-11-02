@@ -127,10 +127,48 @@ C에서의 포인터와 그냥 일반적인 value 값 불러오는 것의 차이
 
 ### 자바의 메모리 구조
 
->to do list
->- 자바 메모리 구조
->- 힙, 스택, 메소드 영역 역할
->- 자바 GC의 동작
+
+#### 자바 메모리 구조
+ 자바의 메모리 구조는 크게 Stack, Heap, Method Area 로 나누어져 있다.
+
+#### 힙, 스택, 메소드 영역 역할
+
+##### 스택 메모리
+스택 메모리는 스택 자료 구조로 관리하는 메모리 구조이다.
+
+스택은 push 후 pop 하는 방식으로 LIFO(Last In First Out)을 따른다.
+
+스택 메모리에는 스택 프레임이 push 되거나 pop 된다. 스택프레임은 메서드 단위로 생성된다고 생각하면 된다. main 메소드가 먼저 push 후 다른 메소드가 연이어 push되며 main 메소드가 마지막으로 pop 되게 된다.
+
+ 스택 프레임은 Local Variables Array, Operand Stack, Frame data로 구성되어 있다.
+  - Local Variables Array : 로컬 변수 저장
+  - Operand Stack : 명령어의 중간 연산 결과를 일시적으로 저장하는 스택
+  - Frame data : 메서드와 관련된 정보
+  
+  메서드의 매개변수도 별도의 메모리 공간을 가진 변수이며 메서드 내부의 로컬 변수의 수명주기는 Stack Frame 단위이다. stack 메모리가 다 차면 StackOverFlow 오류가 발생한다.
+
+##### Heap
+new 키워드로 생성된 인스턴스나 문자열 상수는 **Heap**이라는 메모리 공간에 저장된다.
+
+참조되지 않는 인스턴스나 문자열 상수(미사용)는 **Garbage Collector**라는 쓰레기 수집기가 수거해간다.( 사용하지 않는 것을 회수하여 불필요한 메모리 낭비 방지)
+
+##### Method Area
+자바 가상머신이 시작시 생성 (바이트코드)
+
+자바 코드를 실행하기 위한 중요한 정보 저장
+>Run-time Constant Pool
+>Symbolic Reference
+>Class 정보
+>Field 정보
+>메서드 정보, 정적 메서드 정보
+>interface 정보
+>생성자 정보
+>정적변수
+ 
+ 
+ 
+##### 자바 GC의 동작
+Heap에서 말했듯 Heap 메모리 영역에서 참조되지 않는 인스턴스나 문자열 상수를 수거하여 불필요한 메모리 낭비를 방지하게 된다.
 
 
 
