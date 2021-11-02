@@ -70,14 +70,15 @@ import java.util.Scanner;
 
 public class Main {
 
-	public static void main (String[] args) {
-		Scanner sc = new Scanner(System.in);
-		int i = sc.nextInt(); // 정수 읽기
-		double d = sc.nextDouble();// 실수 읽기
-		String j = sc.next(); // 공백 이전까지 입력된 문자열 읽기
-		String k = sc.nextLine(); //enter 이전까지 입력된 문자열 읽기(스페이스바 포함)
-		Char c = sc.nextChar(); // 문자열 읽기		
-		sc.close();	// Scanner 종료
+public static void main (String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int i = sc.nextInt(); // 정수 읽기
+	double d = sc.nextDouble();// 실수 읽기
+	String j = sc.next(); // 공백 이전까지 입력된 문자열 읽기
+	String k = sc.nextLine(); //enter 이전까지 입력된 문자열 읽기(스페이스바 포함)
+	Char c = sc.nextChar(); // 문자열 읽기
+		
+	sc.close();	// Scanner 종료
 	}
 }
 ```
@@ -88,15 +89,16 @@ public class Main {
 ```java
 import java.io.*;
 	
-	public class Main {
+public class Main {
 	
-		public static void main (String[] args) throws IOException {
-			BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-			
-			int i = Integer.parseInt(br.readLine());
-		}
+	public static void main (String[] args) throws IOException {
+		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+		
+		int i = Integer.parseInt(br.readLine());
 	}
+}
 ```
+
 	더 공부해야 할 키워드
 ```java
 	Stringtokenizer st = new Stringtokenizer(문자열);
