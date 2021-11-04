@@ -25,8 +25,12 @@ System.out.println(a);
 
 
 primitive 타입으로 선언된 변수에 값이 저장되는 과정
+
 operand stack에 리터럴이 일시적으로 적재된 후 변수에 저장될 때는 형변환을 통해 변수에 저장됨.
-정수는 기본적으로 4 byte 크기로 스택 메모리 공간에 저장되고 실수는 8 byte 크기로 저장되게 된다. 하지만 Long 과 float 타입의 경우에는 정수이지만 8 byte, 실수이지만 4 byte 이므로 리터널에 Long 변수와 float 변수임을 알 수 있도록 아래와 같이 접미사를 붙여야 한다.
+
+정수는 기본적으로 4 byte 크기로 스택 메모리 공간에 저장되고 실수는 8 byte 크기로 저장되게 된다.
+
+하지만 Long 과 float 타입의 경우에는 정수이지만 8 byte, 실수이지만 4 byte 이므로 리터널에 Long 변수와 float 변수임을 알 수 있도록 아래와 같이 접미사를 붙여야 한다.
 ```java
 long a = 10000000000000L;
 float b = 3.141592F;
@@ -46,13 +50,17 @@ String a = "First";
 a = "Second";
 System.out.println(a);
 ``` 
-위와 같이 실행 시 `Second` 가 출력된다. String a 값이 "Second"로 바꼇다고 착각할 수 있으나 사실은 a가 가르키는 메모리 주소 값이 바뀐 것 일 뿐 String tpye으로 First는 여전히 Heap 영역 메모리에 저장되어 있다.
+위와 같이 실행 시 `Second` 가 출력된다.
+
+String a 값이 "Second"로 바꼇다고 착각할 수 있으나 사실은 a가 가르키는 메모리 주소 값이 바뀐 것 일 뿐 String tpye으로 First는 여전히 Heap 영역 메모리에 저장되어 있다.
 ___
 
 ### 클래스와 객체
 - 클래스와 객체의 차이는 무엇인가
 클래스는 객체를 만들 수 있는 틀이다.
+
 객체는 세상에 존재하는 모든 것이라고 생각하면 된다.
+
 객체는 data( age)를 가지고 있고 Operation( eatTTeokguk)을 한다.
 ```java
 class Monster{
