@@ -115,15 +115,18 @@ public class Main {
 	
 
 ### Call by Value, Call by Reference
-- 자바의 primitive의 경우 call by value, 객체의 경우는 call by reference
-- 실제 자바는 Call by Value 뿐이다.
+- 자바의 primitive의 경우 call by value, 객체의 경우는 call by reference 라고 생각하면 편하다.
+- 하지만 **실제 자바는 Call by Value 뿐이다.**
 
 Call by value : 값에 의한 호출
 Call by Reference : 주소에 의한 호출
 
 C에서의 포인터와 그냥 일반적인 value 값 불러오는 것의 차이를 말하는 것 같다.
 
-자세히 이해는 못함.
+객체의 경우 heap 메모리 영역에서 메모리주소를 참조하는 형태로 데이터를 저장한다.
+
+[Call by value 실습](https://github.com/jeremy0405/Codesquad_Cocoa/tree/main/Day4/CallByValue/src)
+
 
 ### 자바의 메모리 구조
 
