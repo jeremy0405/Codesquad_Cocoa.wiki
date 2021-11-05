@@ -140,5 +140,5 @@ Str.remove("사과");	// remove(index)는 빠름 but remove(value)는 느림 -> 
 					// ArrayList<Integer>인 경우에는 remove(index) 만 되는 것으로 보임
 String s = Str.get(1);	// 포도
 ```
-[ArrayListMethod](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/ArrayList.html, "말풍선이 이렇게 하는거였나?")
+[ArrayListMethod](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/ArrayList.html "말풍선이 이렇게 하는거였나?")
 
