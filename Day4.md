@@ -165,3 +165,29 @@ String s = Str.get(1);	// 포도
 ```
 [ArrayListMethod](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/ArrayList.html "말풍선이 이렇게 하는거였나?")
 
+___
+### 인터페이스
+
+동일한 목적 하에 동일한 기능을 수행하게끔 강제하는 것이다.
+
+자바의 다형성을 극대화하여 개발코드 수정을 줄이고 프로그램 유지보수성을 높이기 위해 사용한다.
+```java
+public interface Bank {
+	// 상수
+	public int MAX = 10000;
+	
+	// 추상메소드
+	void withDraw(int price);
+	void deposit(int price);
+
+	// 정적 메소드 -> 강제
+	static void auth(String bankName){
+		//내용 있음.		
+	}
+}
+```
+위와 같은 bank 인터페이스를 사용하면 시중에 있는 모든 은행이 withDraw와 deposit 추상메소드를 오버라이딩하여 재구현하여 동일 목적 하에 동일한 기능을 수행하게 만들 수 있다.
+
+정적 메소드인 auth 는 금융결제원(제일높은 상위기관)에서 정한 규칙(메소드) 대로 사용해야 한다.
+
+
