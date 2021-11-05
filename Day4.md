@@ -191,3 +191,65 @@ public interface Bank {
 정적 메소드인 auth 는 금융결제원(제일높은 상위기관)에서 정한 규칙(메소드) 대로 사용해야 한다.
 
 
+#### 다형성이란?
+- 다형성은 하나의 객체 인스턴스가 여러가지 자료형을 가질 수 있는 것
+- 다형성은 is-a 관계
+- 다형성의 관점에서 자식 객체는 부모 객체가 될 수 있으나 부모 객체는 자식 객체가 될 수 없다.
+- 자식 객체는 부모 객체의 성질을 가지고 메모리 공간에 적재된다.
+- 객체의 형 변환은 형 변환하는 자료형으로 사용하겠다는 의미만 존재
+- instaneof라는 연산자를 통해 is-a 관계가 맞는지 확인할 수 있다.
+
+is - a 관점
+- ~~개 is a 리트리버~~
+- 리트리버 is a 개
+
+개의 속성 : 색깔
+개의 행위 : 깨물다, 짖는다
+
+리트리버의 속성 : 색깔
+리트리버의 행위 : 깨물다, 짖는다, 수영하다
+
+불독의 속성 : 색깔
+불독의 행위 : 깨물다, 짖는다, 침흘린다
+
+```java
+public class Dog {
+	protected String color;
+
+	pulbic void bite(){
+		System.out.println("깨물다");
+	}
+	pulbic void bark(){
+		System.out.println("짖다");
+	}	
+}
+
+public class Retriever extends Dog {
+	public void swim() {
+		System.out.println("수영하다");
+	}
+}
+
+public class Bulldog extends Dog {
+	public void slaver() {
+		System.out.println("침흘리다");
+	}
+}
+
+```
+```java
+Retriever Nori = new Retriever();
+Dog Nori = new Retriever();
+
+Dog dog = new Dog();
+Nori = (Retriver) dog; // 형변환 에러발생.
+
+Nori instanceof Retriver // true
+Nori instanceof Dog // true
+Nori instanceof Bulldog // flase
+
+```
+
+객체의 형변환 이해 못함.
+
+
