@@ -55,6 +55,29 @@ System.out.println(a);
 String a 값이 "Second"로 바꼇다고 착각할 수 있으나 사실은 a가 가르키는 메모리 주소 값이 바뀐 것 일 뿐 String tpye으로 First는 여전히 Heap 영역 메모리에 저장되어 있다.
 ___
 
+### 재귀
+재귀란 "원래의 자리로 되돌아가거나 되돌아옴" 이라는 뜻을 가지고 있다. 
+
+프로그래밍에서도 재귀함수를 사용하는 경우가 있는데 함수 내에서 또 다시 자신을 호출하는 것을 의미한다.
+
+예를 들어 피보나치 수열이 가장 유명하다.
+`0 1 1 2 3 5 8 13 21 34 55 89`
+```java
+public static int fibonacci(int n) {
+	if( n <= 1){
+		return n;
+	} else {
+		return fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+public static void main (String[] args) {
+	int n;
+	System.out.println(fibonacci(n));
+}
+```
+
+___
+
 ### 클래스와 객체
 - 클래스와 객체의 차이는 무엇인가
 클래스는 객체를 만들 수 있는 틀이다.
