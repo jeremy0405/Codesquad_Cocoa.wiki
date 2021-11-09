@@ -125,3 +125,25 @@ public class Main {
 접근제어자는 `public`, `protected`, `default`, `private` 가 존재한다. 주로 public 과 private를 쓰게 되며 호눅스는 일단 private로 접근제어자를 설정하고 꼭 필요한 것들만 public으로 변경하는 것이 좋다고 했다.
 
 
+### argument와 parameter 의 차이는?
+|단어|번역  | 의미 |
+|--|--|--|
+|  Parameter|매개변수  | 함수와 메서드 입력 변수(Variable)명|
+|Argument |전달인자, 인자 |함수와 메서드의 입력 값(Value) |
+
+함수 정의 할 때 적는 것은 parameter
+
+
+함수 호출 할 때 입력값은 argument
+
+```java
+int add (int a, int b) {
+	return a + b;
+}
+
+add(1, 3);
+
+a, b -> parameter
+1, 3 -> argument
+```
+
