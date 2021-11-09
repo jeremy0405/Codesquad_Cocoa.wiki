@@ -1,13 +1,7 @@
 ## Codesquad Cocoa
 
-[Day1](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day1)
+# week1
+[Day1](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day1), [Day2](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day2), [Day3](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day3), [Day4](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day4)
 
-[Day2](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day2)
-
-[Day3](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day3)
-
-[Day4](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day4)
-
-[Day6](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day6)
-
-[Day7](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day7)
+# week2
+[Day6](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day6), [Day7](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day7)
