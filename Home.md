@@ -9,3 +9,5 @@
 [Day4](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day4)
 
 [Day6](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day6)
+
+[Day7](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day7)
