@@ -304,3 +304,108 @@ boolean isExist = set.contains("codelatte");
 
 set.remove("카페라떼");
 ```
+
+### `TreeSet`
+
+TreeM을 이용하여 만들어져 있음
+
+Set 이므로 중복 불가
+
+key 값 기준으로 오름차순 정렬
+
+**특징**
+
+1. Tree 구조 기반
+2. TreeMap을 이용하여 구현되므로, TreeMap의 장점과 특징을 그대로 계승
+
+**사용 용도**
+
+1. 저장되는 데이터의 개수가 몇 개인지 예상되지 않는 경우
+2. 삽입과 삭제가 빈번하지 않을 때
+3. 정렬된 값이 필요할 때
+
+```java
+import java.util.TreeSet;
+
+// String value
+TreeSet<String> set = new TreeSet<>();
+
+// 데이터 삽입
+set.add("codelatte");
+set.add("코드라떼");
+
+boolean isExist = set.contains("코드라떼");
+// 있으면 true, 없으면 false
+
+set.remove("코드라떼");
+```
+
+```java
+import java.util.TreeSet;
+
+// String value
+TreeSet<String> set = new TreeSet<>();
+
+// 데이터 삽입
+set.add("1");
+set.add("3");
+set.add("2");
+set.add("4");
+set.add("2");
+set.add("5");
+
+for (String value : set) {
+    System.out.println(value);
+}
+
+// "1", "2", "3", "4", "5"
+```
+
+### `LinkedHashSet`
+
+HashSet을 상속받아 만든 클래스
+
+LinkedHashMap을 이용하기 때문에 순서가 저장이 됨.
+
+**순서**는 저장된 순서를 지킴.
+
+TreeSet은 저장된 순서가 아닌 value값이 정렬되는  것.
+
+```java
+import java.util.LinkedHashSet;
+
+// String value
+LinkedHashSet<String> set = new LinkedHashSet<>();
+
+// 데이터 삽입
+set.add("codelatte");
+set.add("코드라떼");
+set.add("카페라떼");
+
+boolean isExist = set.contains("roka");
+// 있으면 true, 없으면 false
+
+// 데이터 삭제
+set.remove("카페라떼");
+```
+
+```java
+import java.util.LinkedHashSet;
+
+// String value
+LinkedHashSet<String> set = new LinkedHashSet<>();
+
+// 데이터 삽입
+set.add("1");
+set.add("23");
+set.add("3");
+set.add("14");
+set.add("2");
+set.add("5");
+
+for (String value : set) {
+    System.out.println(value);
+}
+
+// "1", "23", "3", "14", "2", "5"
+```
