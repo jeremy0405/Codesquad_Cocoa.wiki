@@ -62,6 +62,8 @@ public static void main (String[] args) {
 	}
 }
 ```
+![KakaoTalk_20211111_165458761](https://user-images.githubusercontent.com/81368630/141264941-8ee26f12-c6f4-402e-936f-b4f13bef5c87.jpg)
+
 ### 멤버 변수
 특정 객체(Class)와 연결된 변수.
 ```java
