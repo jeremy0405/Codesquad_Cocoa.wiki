@@ -215,3 +215,26 @@ Durablility (영속성, 지속성)
 아직 이것을 공부할 수 있는 역량이 안됨.
 
 미루자..
+
+
+## Dan Keyword
+
+### static method
+실무에서는 생각보다 static 메소드를 사용할 일이 많지 않다.
+
+- 정적 팩토리 메소드는 괜찮음.
+- 범용 로직이라면 static 메소드들로만 이루어진 util 클래스를 만든다.
+- 특화 로직이라면 static 메소드들로만 helper 클래스를 만든다.
+- 혼용은 추천하지 않는다.
+- 실무에서는 인터페이스를 많이 쓰는데, static 메소드는 만들 수가 없다.
+- 현재의 편의와 성능을 위해서 istance method 와 static method 를 혼용해서 썻는데, 기능이 추가되어 interface 를 만들어야 되는 시점이 오면 어짜피 분리해야된다.
+
+
+### soft delete
+DB 데이터를 실제로 삭제하는 것이 아닌 데이터를 다른 공간에 보관하는 것을 말한다. (사실 사용자에게만 안보이도록 구현)
+
+soft delete가 굉장히 많이 구현되는 도메인인 경우 1000개의 데이터 중 900개의 데이터가 soft delete가 되었다면 100개의 데이터를 보여주기 위해 너무많은 자원을 소비할 것이다. 따라서 이러한 경우에는 따로 delete table을 만들어야 한다. 하지만 보통의 경우 실무에서 soft delete를 많이 사용한다고 한다.
+
+
+### stream
+`map`, `foreach`,`collecton`,`distinct`,`reduce`
