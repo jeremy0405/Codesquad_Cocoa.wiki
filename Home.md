@@ -1,4 +1,4 @@
-## Codesquad Cocoa
+## Codesquad Cocoa TIL
 
 ### week1
 [Day1](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day1), [Day2](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day2), [Day3](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day3), [Day4](https://github.com/jeremy0405/Codesquad_Cocoa/wiki/Day4)
