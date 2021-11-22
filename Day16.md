@@ -240,6 +240,8 @@ Menubar 설계와 똑같이 PopupMenu 설계하면 됨.
 
 ### Layout
 ![image](https://user-images.githubusercontent.com/81368630/142875500-28dd7ced-1a62-4119-821c-237f029936dd.png)
+
+[출처-자바의 정석 2판 AWT](https://codechobo.tistory.com/6)
 #### BorderLayout
 North, South, East, West, Center 로 나누고 각 영역에 하나의 컴포넌트만을 배치
 
